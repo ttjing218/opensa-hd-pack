@@ -11,7 +11,7 @@
 ## 下载
 
 1. 先到 [OpenSA 游戏仓库](https://github.com/601444279/opensa-web) 安装游戏或更新补丁，确认登录页右下角显示 v8.0.39 或兼容的后续版本。
-2. 打开 [高清资源包下载页](https://github.com/ttjing218/opensa-hd-pack/releases)，在 **v8.0.39** 的 **Assets** 下下载 `OpenSA-HD-8.0.39.zip`。若尚未看到该版本，请等本次发布完成。GitHub 自动生成的 Source code 不含贴图。
+2. [直接下载 OpenSA-HD-8.0.39.zip](https://github.com/ttjing218/opensa-hd-pack/releases/download/v8.0.39/OpenSA-HD-8.0.39.zip)，也可在 [发布页](https://github.com/ttjing218/opensa-hd-pack/releases/tag/v8.0.39) 的 **Assets** 下选择同名文件。GitHub 自动生成的 Source code 不含贴图。
 
 ## 安装与切换
 
